@@ -1,0 +1,9 @@
+[package]
+name = "leonida-vk-probe"
+version = "0.1.0"
+edition = "2021"
+description = "Vulkan 1.3 and memory readiness diagnostic tool for Project Leonida"
+
+[[bin]]
+name = "leonida-probe"
+path = "src/main.rs"
